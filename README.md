@@ -1,5 +1,10 @@
 ﻿# TicketSense AI
 
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)](https://ticketsense-ai-akash.streamlit.app)
+[![Tests](https://img.shields.io/badge/Tests-35%20Passed-success?style=for-the-badge)]()
+[![Python](https://img.shields.io/badge/Python-3.13-3776AB?style=for-the-badge&logo=python&logoColor=white)]()
+
+
 ### Hybrid ML and Generative AI for IT Service Desk Intelligence
 
 TicketSense AI is an intelligent service desk triage prototype that
@@ -243,3 +248,4 @@ GitHub: https://github.com/akashsmb10
 
 Developed as an applied Machine Learning, NLP and Generative AI
 portfolio project.
+
