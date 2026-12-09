@@ -1,0 +1,538 @@
+{
+  "train_rows": 432,
+  "test_rows": 144,
+  "train_scenarios": 54,
+  "test_scenarios": 18,
+  "labels": [
+    "Access",
+    "Application",
+    "Email",
+    "Hardware",
+    "Infrastructure",
+    "Network"
+  ],
+  "models": {
+    "Word-only baseline": {
+      "cv_macro_f1": 0.5821853593068528,
+      "accuracy": 0.8888888888888888,
+      "report": {
+        "Access": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 24.0
+        },
+        "Application": {
+          "precision": 1.0,
+          "recall": 0.6666666666666666,
+          "f1-score": 0.8,
+          "support": 24.0
+        },
+        "Email": {
+          "precision": 1.0,
+          "recall": 0.6666666666666666,
+          "f1-score": 0.8,
+          "support": 24.0
+        },
+        "Hardware": {
+          "precision": 0.75,
+          "recall": 1.0,
+          "f1-score": 0.8571428571428571,
+          "support": 24.0
+        },
+        "Infrastructure": {
+          "precision": 0.75,
+          "recall": 1.0,
+          "f1-score": 0.8571428571428571,
+          "support": 24.0
+        },
+        "Network": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 24.0
+        },
+        "accuracy": 0.8888888888888888,
+        "macro avg": {
+          "precision": 0.9166666666666666,
+          "recall": 0.8888888888888888,
+          "f1-score": 0.8857142857142857,
+          "support": 144.0
+        },
+        "weighted avg": {
+          "precision": 0.9166666666666666,
+          "recall": 0.8888888888888888,
+          "f1-score": 0.8857142857142857,
+          "support": 144.0
+        }
+      },
+      "confusion_matrix": [
+        [
+          24,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          16,
+          0,
+          8,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          16,
+          0,
+          8,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          24,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          24,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          24
+        ]
+      ]
+    },
+    "Logistic Regression": {
+      "cv_macro_f1": 0.6820102623283493,
+      "accuracy": 0.9513888888888888,
+      "report": {
+        "Access": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 24.0
+        },
+        "Application": {
+          "precision": 1.0,
+          "recall": 0.7083333333333334,
+          "f1-score": 0.8292682926829268,
+          "support": 24.0
+        },
+        "Email": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 24.0
+        },
+        "Hardware": {
+          "precision": 0.7741935483870968,
+          "recall": 1.0,
+          "f1-score": 0.8727272727272727,
+          "support": 24.0
+        },
+        "Infrastructure": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 24.0
+        },
+        "Network": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 24.0
+        },
+        "accuracy": 0.9513888888888888,
+        "macro avg": {
+          "precision": 0.9623655913978495,
+          "recall": 0.951388888888889,
+          "f1-score": 0.9503325942350331,
+          "support": 144.0
+        },
+        "weighted avg": {
+          "precision": 0.9623655913978494,
+          "recall": 0.9513888888888888,
+          "f1-score": 0.9503325942350332,
+          "support": 144.0
+        }
+      },
+      "confusion_matrix": [
+        [
+          24,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          17,
+          0,
+          7,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          24,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          24,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          24,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          24
+        ]
+      ]
+    },
+    "Naive Bayes": {
+      "cv_macro_f1": 0.6074742940233743,
+      "accuracy": 0.9166666666666666,
+      "report": {
+        "Access": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 24.0
+        },
+        "Application": {
+          "precision": 0.8,
+          "recall": 0.6666666666666666,
+          "f1-score": 0.7272727272727273,
+          "support": 24.0
+        },
+        "Email": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 24.0
+        },
+        "Hardware": {
+          "precision": 0.75,
+          "recall": 1.0,
+          "f1-score": 0.8571428571428571,
+          "support": 24.0
+        },
+        "Infrastructure": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 24.0
+        },
+        "Network": {
+          "precision": 1.0,
+          "recall": 0.8333333333333334,
+          "f1-score": 0.9090909090909091,
+          "support": 24.0
+        },
+        "accuracy": 0.9166666666666666,
+        "macro avg": {
+          "precision": 0.9249999999999999,
+          "recall": 0.9166666666666665,
+          "f1-score": 0.9155844155844156,
+          "support": 144.0
+        },
+        "weighted avg": {
+          "precision": 0.9249999999999999,
+          "recall": 0.9166666666666666,
+          "f1-score": 0.9155844155844155,
+          "support": 144.0
+        }
+      },
+      "confusion_matrix": [
+        [
+          24,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          16,
+          0,
+          8,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          24,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          24,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          24,
+          0
+        ],
+        [
+          0,
+          4,
+          0,
+          0,
+          0,
+          20
+        ]
+      ]
+    },
+    "Linear SVM": {
+      "cv_macro_f1": 0.6947646046025673,
+      "accuracy": 0.9444444444444444,
+      "report": {
+        "Access": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 24.0
+        },
+        "Application": {
+          "precision": 1.0,
+          "recall": 0.6666666666666666,
+          "f1-score": 0.8,
+          "support": 24.0
+        },
+        "Email": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 24.0
+        },
+        "Hardware": {
+          "precision": 0.75,
+          "recall": 1.0,
+          "f1-score": 0.8571428571428571,
+          "support": 24.0
+        },
+        "Infrastructure": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 24.0
+        },
+        "Network": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 24.0
+        },
+        "accuracy": 0.9444444444444444,
+        "macro avg": {
+          "precision": 0.9583333333333334,
+          "recall": 0.9444444444444443,
+          "f1-score": 0.9428571428571427,
+          "support": 144.0
+        },
+        "weighted avg": {
+          "precision": 0.9583333333333334,
+          "recall": 0.9444444444444444,
+          "f1-score": 0.9428571428571428,
+          "support": 144.0
+        }
+      },
+      "confusion_matrix": [
+        [
+          24,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          16,
+          0,
+          8,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          24,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          24,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          24,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          24
+        ]
+      ]
+    }
+  },
+  "deployed": "Logistic Regression",
+  "report": {
+    "Access": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 24.0
+    },
+    "Application": {
+      "precision": 1.0,
+      "recall": 0.7083333333333334,
+      "f1-score": 0.8292682926829268,
+      "support": 24.0
+    },
+    "Email": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 24.0
+    },
+    "Hardware": {
+      "precision": 0.7741935483870968,
+      "recall": 1.0,
+      "f1-score": 0.8727272727272727,
+      "support": 24.0
+    },
+    "Infrastructure": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 24.0
+    },
+    "Network": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 24.0
+    },
+    "accuracy": 0.9513888888888888,
+    "macro avg": {
+      "precision": 0.9623655913978495,
+      "recall": 0.951388888888889,
+      "f1-score": 0.9503325942350331,
+      "support": 144.0
+    },
+    "weighted avg": {
+      "precision": 0.9623655913978494,
+      "recall": 0.9513888888888888,
+      "f1-score": 0.9503325942350332,
+      "support": 144.0
+    }
+  },
+  "confusion_matrix": [
+    [
+      24,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      17,
+      0,
+      7,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      24,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      24,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      24,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      24
+    ]
+  ]
+}

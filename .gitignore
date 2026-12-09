@@ -1,0 +1,40 @@
+# Python environments
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+
+# Secrets
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+secrets.toml
+*.pem
+*.key
+
+# Temporary files
+*.bak
+*_backup.py
+*_backup.txt
+final_polish.py
+
+# IDE and operating system
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Runtime exports
+*.log
+session.csv
+draft.json
+
+# Testing and coverage
+.coverage
+htmlcov/

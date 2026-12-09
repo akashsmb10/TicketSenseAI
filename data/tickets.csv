@@ -1,0 +1,577 @@
+id,text,category,scenario
+T0001,VPN tunnel drops during remote work.,Network,Network-00
+T0002,Please investigate: VPN tunnel drops during remote work.,Network,Network-00
+T0003,"Since this morning, VPN tunnel drops during remote work. Can you help?",Network,Network-00
+T0004,Employee reports VPN tunnel drops during remote work after restart.,Network,Network-00
+T0005,Support needed because VPN tunnel drops during remote work.,Network,Network-00
+T0006,"During routine work, VPN tunnel drops during remote work.",Network,Network-00
+T0007,Recurring issue: VPN tunnel drops during remote work.,Network,Network-00
+T0008,Observed today: VPN tunnel drops during remote work.,Network,Network-00
+T0009,Wi-Fi signal disappears in meeting room.,Network,Network-01
+T0010,Please investigate: Wi-Fi signal disappears in meeting room.,Network,Network-01
+T0011,"Since this morning, Wi-Fi signal disappears in meeting room. Can you help?",Network,Network-01
+T0012,Employee reports Wi-Fi signal disappears in meeting room after restart.,Network,Network-01
+T0013,Support needed because Wi-Fi signal disappears in meeting room.,Network,Network-01
+T0014,"During routine work, Wi-Fi signal disappears in meeting room.",Network,Network-01
+T0015,Recurring issue: Wi-Fi signal disappears in meeting room.,Network,Network-01
+T0016,Observed today: Wi-Fi signal disappears in meeting room.,Network,Network-01
+T0017,DNS cannot resolve internal hostname.,Network,Network-02
+T0018,Please investigate: DNS cannot resolve internal hostname.,Network,Network-02
+T0019,"Since this morning, DNS cannot resolve internal hostname. Can you help?",Network,Network-02
+T0020,Employee reports DNS cannot resolve internal hostname after restart.,Network,Network-02
+T0021,Support needed because DNS cannot resolve internal hostname.,Network,Network-02
+T0022,"During routine work, DNS cannot resolve internal hostname.",Network,Network-02
+T0023,Recurring issue: DNS cannot resolve internal hostname.,Network,Network-02
+T0024,Observed today: DNS cannot resolve internal hostname.,Network,Network-02
+T0025,proxy rejects web traffic.,Network,Network-03
+T0026,Please investigate: proxy rejects web traffic.,Network,Network-03
+T0027,"Since this morning, proxy rejects web traffic. Can you help?",Network,Network-03
+T0028,Employee reports proxy rejects web traffic after restart.,Network,Network-03
+T0029,Support needed because proxy rejects web traffic.,Network,Network-03
+T0030,"During routine work, proxy rejects web traffic.",Network,Network-03
+T0031,Recurring issue: proxy rejects web traffic.,Network,Network-03
+T0032,Observed today: proxy rejects web traffic.,Network,Network-03
+T0033,ethernet adapter loses network link.,Network,Network-04
+T0034,Please investigate: ethernet adapter loses network link.,Network,Network-04
+T0035,"Since this morning, ethernet adapter loses network link. Can you help?",Network,Network-04
+T0036,Employee reports ethernet adapter loses network link after restart.,Network,Network-04
+T0037,Support needed because ethernet adapter loses network link.,Network,Network-04
+T0038,"During routine work, ethernet adapter loses network link.",Network,Network-04
+T0039,Recurring issue: ethernet adapter loses network link.,Network,Network-04
+T0040,Observed today: ethernet adapter loses network link.,Network,Network-04
+T0041,router packet loss causes slow connection.,Network,Network-05
+T0042,Please investigate: router packet loss causes slow connection.,Network,Network-05
+T0043,"Since this morning, router packet loss causes slow connection. Can you help?",Network,Network-05
+T0044,Employee reports router packet loss causes slow connection after restart.,Network,Network-05
+T0045,Support needed because router packet loss causes slow connection.,Network,Network-05
+T0046,"During routine work, router packet loss causes slow connection.",Network,Network-05
+T0047,Recurring issue: router packet loss causes slow connection.,Network,Network-05
+T0048,Observed today: router packet loss causes slow connection.,Network,Network-05
+T0049,wireless access point fails to connect.,Network,Network-06
+T0050,Please investigate: wireless access point fails to connect.,Network,Network-06
+T0051,"Since this morning, wireless access point fails to connect. Can you help?",Network,Network-06
+T0052,Employee reports wireless access point fails to connect after restart.,Network,Network-06
+T0053,Support needed because wireless access point fails to connect.,Network,Network-06
+T0054,"During routine work, wireless access point fails to connect.",Network,Network-06
+T0055,Recurring issue: wireless access point fails to connect.,Network,Network-06
+T0056,Observed today: wireless access point fails to connect.,Network,Network-06
+T0057,VPN certificate prevents tunnel connection.,Network,Network-07
+T0058,Please investigate: VPN certificate prevents tunnel connection.,Network,Network-07
+T0059,"Since this morning, VPN certificate prevents tunnel connection. Can you help?",Network,Network-07
+T0060,Employee reports VPN certificate prevents tunnel connection after restart.,Network,Network-07
+T0061,Support needed because VPN certificate prevents tunnel connection.,Network,Network-07
+T0062,"During routine work, VPN certificate prevents tunnel connection.",Network,Network-07
+T0063,Recurring issue: VPN certificate prevents tunnel connection.,Network,Network-07
+T0064,Observed today: VPN certificate prevents tunnel connection.,Network,Network-07
+T0065,network firewall blocks outbound traffic.,Network,Network-08
+T0066,Please investigate: network firewall blocks outbound traffic.,Network,Network-08
+T0067,"Since this morning, network firewall blocks outbound traffic. Can you help?",Network,Network-08
+T0068,Employee reports network firewall blocks outbound traffic after restart.,Network,Network-08
+T0069,Support needed because network firewall blocks outbound traffic.,Network,Network-08
+T0070,"During routine work, network firewall blocks outbound traffic.",Network,Network-08
+T0071,Recurring issue: network firewall blocks outbound traffic.,Network,Network-08
+T0072,Observed today: network firewall blocks outbound traffic.,Network,Network-08
+T0073,Wi-Fi authentication fails on office network.,Network,Network-09
+T0074,Please investigate: Wi-Fi authentication fails on office network.,Network,Network-09
+T0075,"Since this morning, Wi-Fi authentication fails on office network. Can you help?",Network,Network-09
+T0076,Employee reports Wi-Fi authentication fails on office network after restart.,Network,Network-09
+T0077,Support needed because Wi-Fi authentication fails on office network.,Network,Network-09
+T0078,"During routine work, Wi-Fi authentication fails on office network.",Network,Network-09
+T0079,Recurring issue: Wi-Fi authentication fails on office network.,Network,Network-09
+T0080,Observed today: Wi-Fi authentication fails on office network.,Network,Network-09
+T0081,DNS resolver returns incorrect address.,Network,Network-10
+T0082,Please investigate: DNS resolver returns incorrect address.,Network,Network-10
+T0083,"Since this morning, DNS resolver returns incorrect address. Can you help?",Network,Network-10
+T0084,Employee reports DNS resolver returns incorrect address after restart.,Network,Network-10
+T0085,Support needed because DNS resolver returns incorrect address.,Network,Network-10
+T0086,"During routine work, DNS resolver returns incorrect address.",Network,Network-10
+T0087,Recurring issue: DNS resolver returns incorrect address.,Network,Network-10
+T0088,Observed today: DNS resolver returns incorrect address.,Network,Network-10
+T0089,network latency spikes across branch connection.,Network,Network-11
+T0090,Please investigate: network latency spikes across branch connection.,Network,Network-11
+T0091,"Since this morning, network latency spikes across branch connection. Can you help?",Network,Network-11
+T0092,Employee reports network latency spikes across branch connection after restart.,Network,Network-11
+T0093,Support needed because network latency spikes across branch connection.,Network,Network-11
+T0094,"During routine work, network latency spikes across branch connection.",Network,Network-11
+T0095,Recurring issue: network latency spikes across branch connection.,Network,Network-11
+T0096,Observed today: network latency spikes across branch connection.,Network,Network-11
+T0097,password reset link expired.,Access,Access-00
+T0098,Please investigate: password reset link expired.,Access,Access-00
+T0099,"Since this morning, password reset link expired. Can you help?",Access,Access-00
+T0100,Employee reports password reset link expired after restart.,Access,Access-00
+T0101,Support needed because password reset link expired.,Access,Access-00
+T0102,"During routine work, password reset link expired.",Access,Access-00
+T0103,Recurring issue: password reset link expired.,Access,Access-00
+T0104,Observed today: password reset link expired.,Access,Access-00
+T0105,account locked after login attempts.,Access,Access-01
+T0106,Please investigate: account locked after login attempts.,Access,Access-01
+T0107,"Since this morning, account locked after login attempts. Can you help?",Access,Access-01
+T0108,Employee reports account locked after login attempts after restart.,Access,Access-01
+T0109,Support needed because account locked after login attempts.,Access,Access-01
+T0110,"During routine work, account locked after login attempts.",Access,Access-01
+T0111,Recurring issue: account locked after login attempts.,Access,Access-01
+T0112,Observed today: account locked after login attempts.,Access,Access-01
+T0113,MFA verification code rejected.,Access,Access-02
+T0114,Please investigate: MFA verification code rejected.,Access,Access-02
+T0115,"Since this morning, MFA verification code rejected. Can you help?",Access,Access-02
+T0116,Employee reports MFA verification code rejected after restart.,Access,Access-02
+T0117,Support needed because MFA verification code rejected.,Access,Access-02
+T0118,"During routine work, MFA verification code rejected.",Access,Access-02
+T0119,Recurring issue: MFA verification code rejected.,Access,Access-02
+T0120,Observed today: MFA verification code rejected.,Access,Access-02
+T0121,portal permission denied for user role.,Access,Access-03
+T0122,Please investigate: portal permission denied for user role.,Access,Access-03
+T0123,"Since this morning, portal permission denied for user role. Can you help?",Access,Access-03
+T0124,Employee reports portal permission denied for user role after restart.,Access,Access-03
+T0125,Support needed because portal permission denied for user role.,Access,Access-03
+T0126,"During routine work, portal permission denied for user role.",Access,Access-03
+T0127,Recurring issue: portal permission denied for user role.,Access,Access-03
+T0128,Observed today: portal permission denied for user role.,Access,Access-03
+T0129,SSO authentication loops at login.,Access,Access-04
+T0130,Please investigate: SSO authentication loops at login.,Access,Access-04
+T0131,"Since this morning, SSO authentication loops at login. Can you help?",Access,Access-04
+T0132,Employee reports SSO authentication loops at login after restart.,Access,Access-04
+T0133,Support needed because SSO authentication loops at login.,Access,Access-04
+T0134,"During routine work, SSO authentication loops at login.",Access,Access-04
+T0135,Recurring issue: SSO authentication loops at login.,Access,Access-04
+T0136,Observed today: SSO authentication loops at login.,Access,Access-04
+T0137,account provisioning missing employee role.,Access,Access-05
+T0138,Please investigate: account provisioning missing employee role.,Access,Access-05
+T0139,"Since this morning, account provisioning missing employee role. Can you help?",Access,Access-05
+T0140,Employee reports account provisioning missing employee role after restart.,Access,Access-05
+T0141,Support needed because account provisioning missing employee role.,Access,Access-05
+T0142,"During routine work, account provisioning missing employee role.",Access,Access-05
+T0143,Recurring issue: account provisioning missing employee role.,Access,Access-05
+T0144,Observed today: account provisioning missing employee role.,Access,Access-05
+T0145,access token expired during sign in.,Access,Access-06
+T0146,Please investigate: access token expired during sign in.,Access,Access-06
+T0147,"Since this morning, access token expired during sign in. Can you help?",Access,Access-06
+T0148,Employee reports access token expired during sign in after restart.,Access,Access-06
+T0149,Support needed because access token expired during sign in.,Access,Access-06
+T0150,"During routine work, access token expired during sign in.",Access,Access-06
+T0151,Recurring issue: access token expired during sign in.,Access,Access-06
+T0152,Observed today: access token expired during sign in.,Access,Access-06
+T0153,password change rejected by identity policy.,Access,Access-07
+T0154,Please investigate: password change rejected by identity policy.,Access,Access-07
+T0155,"Since this morning, password change rejected by identity policy. Can you help?",Access,Access-07
+T0156,Employee reports password change rejected by identity policy after restart.,Access,Access-07
+T0157,Support needed because password change rejected by identity policy.,Access,Access-07
+T0158,"During routine work, password change rejected by identity policy.",Access,Access-07
+T0159,Recurring issue: password change rejected by identity policy.,Access,Access-07
+T0160,Observed today: password change rejected by identity policy.,Access,Access-07
+T0161,MFA authenticator lost after phone replacement.,Access,Access-08
+T0162,Please investigate: MFA authenticator lost after phone replacement.,Access,Access-08
+T0163,"Since this morning, MFA authenticator lost after phone replacement. Can you help?",Access,Access-08
+T0164,Employee reports MFA authenticator lost after phone replacement after restart.,Access,Access-08
+T0165,Support needed because MFA authenticator lost after phone replacement.,Access,Access-08
+T0166,"During routine work, MFA authenticator lost after phone replacement.",Access,Access-08
+T0167,Recurring issue: MFA authenticator lost after phone replacement.,Access,Access-08
+T0168,Observed today: MFA authenticator lost after phone replacement.,Access,Access-08
+T0169,login account disabled after leave.,Access,Access-09
+T0170,Please investigate: login account disabled after leave.,Access,Access-09
+T0171,"Since this morning, login account disabled after leave. Can you help?",Access,Access-09
+T0172,Employee reports login account disabled after leave after restart.,Access,Access-09
+T0173,Support needed because login account disabled after leave.,Access,Access-09
+T0174,"During routine work, login account disabled after leave.",Access,Access-09
+T0175,Recurring issue: login account disabled after leave.,Access,Access-09
+T0176,Observed today: login account disabled after leave.,Access,Access-09
+T0177,user permission missing for shared resource.,Access,Access-10
+T0178,Please investigate: user permission missing for shared resource.,Access,Access-10
+T0179,"Since this morning, user permission missing for shared resource. Can you help?",Access,Access-10
+T0180,Employee reports user permission missing for shared resource after restart.,Access,Access-10
+T0181,Support needed because user permission missing for shared resource.,Access,Access-10
+T0182,"During routine work, user permission missing for shared resource.",Access,Access-10
+T0183,Recurring issue: user permission missing for shared resource.,Access,Access-10
+T0184,Observed today: user permission missing for shared resource.,Access,Access-10
+T0185,SSO identity provider rejects credentials.,Access,Access-11
+T0186,Please investigate: SSO identity provider rejects credentials.,Access,Access-11
+T0187,"Since this morning, SSO identity provider rejects credentials. Can you help?",Access,Access-11
+T0188,Employee reports SSO identity provider rejects credentials after restart.,Access,Access-11
+T0189,Support needed because SSO identity provider rejects credentials.,Access,Access-11
+T0190,"During routine work, SSO identity provider rejects credentials.",Access,Access-11
+T0191,Recurring issue: SSO identity provider rejects credentials.,Access,Access-11
+T0192,Observed today: SSO identity provider rejects credentials.,Access,Access-11
+T0193,Outlook crashes opening inbox.,Email,Email-00
+T0194,Please investigate: Outlook crashes opening inbox.,Email,Email-00
+T0195,"Since this morning, Outlook crashes opening inbox. Can you help?",Email,Email-00
+T0196,Employee reports Outlook crashes opening inbox after restart.,Email,Email-00
+T0197,Support needed because Outlook crashes opening inbox.,Email,Email-00
+T0198,"During routine work, Outlook crashes opening inbox.",Email,Email-00
+T0199,Recurring issue: Outlook crashes opening inbox.,Email,Email-00
+T0200,Observed today: Outlook crashes opening inbox.,Email,Email-00
+T0201,mailbox quota prevents receiving email.,Email,Email-01
+T0202,Please investigate: mailbox quota prevents receiving email.,Email,Email-01
+T0203,"Since this morning, mailbox quota prevents receiving email. Can you help?",Email,Email-01
+T0204,Employee reports mailbox quota prevents receiving email after restart.,Email,Email-01
+T0205,Support needed because mailbox quota prevents receiving email.,Email,Email-01
+T0206,"During routine work, mailbox quota prevents receiving email.",Email,Email-01
+T0207,Recurring issue: mailbox quota prevents receiving email.,Email,Email-01
+T0208,Observed today: mailbox quota prevents receiving email.,Email,Email-01
+T0209,email stuck in outbox.,Email,Email-02
+T0210,Please investigate: email stuck in outbox.,Email,Email-02
+T0211,"Since this morning, email stuck in outbox. Can you help?",Email,Email-02
+T0212,Employee reports email stuck in outbox after restart.,Email,Email-02
+T0213,Support needed because email stuck in outbox.,Email,Email-02
+T0214,"During routine work, email stuck in outbox.",Email,Email-02
+T0215,Recurring issue: email stuck in outbox.,Email,Email-02
+T0216,Observed today: email stuck in outbox.,Email,Email-02
+T0217,calendar meeting invitation not delivered.,Email,Email-03
+T0218,Please investigate: calendar meeting invitation not delivered.,Email,Email-03
+T0219,"Since this morning, calendar meeting invitation not delivered. Can you help?",Email,Email-03
+T0220,Employee reports calendar meeting invitation not delivered after restart.,Email,Email-03
+T0221,Support needed because calendar meeting invitation not delivered.,Email,Email-03
+T0222,"During routine work, calendar meeting invitation not delivered.",Email,Email-03
+T0223,Recurring issue: calendar meeting invitation not delivered.,Email,Email-03
+T0224,Observed today: calendar meeting invitation not delivered.,Email,Email-03
+T0225,mail attachment cannot open in Outlook.,Email,Email-04
+T0226,Please investigate: mail attachment cannot open in Outlook.,Email,Email-04
+T0227,"Since this morning, mail attachment cannot open in Outlook. Can you help?",Email,Email-04
+T0228,Employee reports mail attachment cannot open in Outlook after restart.,Email,Email-04
+T0229,Support needed because mail attachment cannot open in Outlook.,Email,Email-04
+T0230,"During routine work, mail attachment cannot open in Outlook.",Email,Email-04
+T0231,Recurring issue: mail attachment cannot open in Outlook.,Email,Email-04
+T0232,Observed today: mail attachment cannot open in Outlook.,Email,Email-04
+T0233,spam filter quarantines legitimate email.,Email,Email-05
+T0234,Please investigate: spam filter quarantines legitimate email.,Email,Email-05
+T0235,"Since this morning, spam filter quarantines legitimate email. Can you help?",Email,Email-05
+T0236,Employee reports spam filter quarantines legitimate email after restart.,Email,Email-05
+T0237,Support needed because spam filter quarantines legitimate email.,Email,Email-05
+T0238,"During routine work, spam filter quarantines legitimate email.",Email,Email-05
+T0239,Recurring issue: spam filter quarantines legitimate email.,Email,Email-05
+T0240,Observed today: spam filter quarantines legitimate email.,Email,Email-05
+T0241,mail sync delayed on mobile.,Email,Email-06
+T0242,Please investigate: mail sync delayed on mobile.,Email,Email-06
+T0243,"Since this morning, mail sync delayed on mobile. Can you help?",Email,Email-06
+T0244,Employee reports mail sync delayed on mobile after restart.,Email,Email-06
+T0245,Support needed because mail sync delayed on mobile.,Email,Email-06
+T0246,"During routine work, mail sync delayed on mobile.",Email,Email-06
+T0247,Recurring issue: mail sync delayed on mobile.,Email,Email-06
+T0248,Observed today: mail sync delayed on mobile.,Email,Email-06
+T0249,shared mailbox missing from Outlook.,Email,Email-07
+T0250,Please investigate: shared mailbox missing from Outlook.,Email,Email-07
+T0251,"Since this morning, shared mailbox missing from Outlook. Can you help?",Email,Email-07
+T0252,Employee reports shared mailbox missing from Outlook after restart.,Email,Email-07
+T0253,Support needed because shared mailbox missing from Outlook.,Email,Email-07
+T0254,"During routine work, shared mailbox missing from Outlook.",Email,Email-07
+T0255,Recurring issue: shared mailbox missing from Outlook.,Email,Email-07
+T0256,Observed today: shared mailbox missing from Outlook.,Email,Email-07
+T0257,email forwarding rule not working.,Email,Email-08
+T0258,Please investigate: email forwarding rule not working.,Email,Email-08
+T0259,"Since this morning, email forwarding rule not working. Can you help?",Email,Email-08
+T0260,Employee reports email forwarding rule not working after restart.,Email,Email-08
+T0261,Support needed because email forwarding rule not working.,Email,Email-08
+T0262,"During routine work, email forwarding rule not working.",Email,Email-08
+T0263,Recurring issue: email forwarding rule not working.,Email,Email-08
+T0264,Observed today: email forwarding rule not working.,Email,Email-08
+T0265,calendar availability missing in Outlook.,Email,Email-09
+T0266,Please investigate: calendar availability missing in Outlook.,Email,Email-09
+T0267,"Since this morning, calendar availability missing in Outlook. Can you help?",Email,Email-09
+T0268,Employee reports calendar availability missing in Outlook after restart.,Email,Email-09
+T0269,Support needed because calendar availability missing in Outlook.,Email,Email-09
+T0270,"During routine work, calendar availability missing in Outlook.",Email,Email-09
+T0271,Recurring issue: calendar availability missing in Outlook.,Email,Email-09
+T0272,Observed today: calendar availability missing in Outlook.,Email,Email-09
+T0273,mail delivery bounced by recipient server.,Email,Email-10
+T0274,Please investigate: mail delivery bounced by recipient server.,Email,Email-10
+T0275,"Since this morning, mail delivery bounced by recipient server. Can you help?",Email,Email-10
+T0276,Employee reports mail delivery bounced by recipient server after restart.,Email,Email-10
+T0277,Support needed because mail delivery bounced by recipient server.,Email,Email-10
+T0278,"During routine work, mail delivery bounced by recipient server.",Email,Email-10
+T0279,Recurring issue: mail delivery bounced by recipient server.,Email,Email-10
+T0280,Observed today: mail delivery bounced by recipient server.,Email,Email-10
+T0281,email signature missing from outgoing messages.,Email,Email-11
+T0282,Please investigate: email signature missing from outgoing messages.,Email,Email-11
+T0283,"Since this morning, email signature missing from outgoing messages. Can you help?",Email,Email-11
+T0284,Employee reports email signature missing from outgoing messages after restart.,Email,Email-11
+T0285,Support needed because email signature missing from outgoing messages.,Email,Email-11
+T0286,"During routine work, email signature missing from outgoing messages.",Email,Email-11
+T0287,Recurring issue: email signature missing from outgoing messages.,Email,Email-11
+T0288,Observed today: email signature missing from outgoing messages.,Email,Email-11
+T0289,laptop battery does not charge.,Hardware,Hardware-00
+T0290,Please investigate: laptop battery does not charge.,Hardware,Hardware-00
+T0291,"Since this morning, laptop battery does not charge. Can you help?",Hardware,Hardware-00
+T0292,Employee reports laptop battery does not charge after restart.,Hardware,Hardware-00
+T0293,Support needed because laptop battery does not charge.,Hardware,Hardware-00
+T0294,"During routine work, laptop battery does not charge.",Hardware,Hardware-00
+T0295,Recurring issue: laptop battery does not charge.,Hardware,Hardware-00
+T0296,Observed today: laptop battery does not charge.,Hardware,Hardware-00
+T0297,monitor screen flickers continuously.,Hardware,Hardware-01
+T0298,Please investigate: monitor screen flickers continuously.,Hardware,Hardware-01
+T0299,"Since this morning, monitor screen flickers continuously. Can you help?",Hardware,Hardware-01
+T0300,Employee reports monitor screen flickers continuously after restart.,Hardware,Hardware-01
+T0301,Support needed because monitor screen flickers continuously.,Hardware,Hardware-01
+T0302,"During routine work, monitor screen flickers continuously.",Hardware,Hardware-01
+T0303,Recurring issue: monitor screen flickers continuously.,Hardware,Hardware-01
+T0304,Observed today: monitor screen flickers continuously.,Hardware,Hardware-01
+T0305,keyboard keys fail to respond.,Hardware,Hardware-02
+T0306,Please investigate: keyboard keys fail to respond.,Hardware,Hardware-02
+T0307,"Since this morning, keyboard keys fail to respond. Can you help?",Hardware,Hardware-02
+T0308,Employee reports keyboard keys fail to respond after restart.,Hardware,Hardware-02
+T0309,Support needed because keyboard keys fail to respond.,Hardware,Hardware-02
+T0310,"During routine work, keyboard keys fail to respond.",Hardware,Hardware-02
+T0311,Recurring issue: keyboard keys fail to respond.,Hardware,Hardware-02
+T0312,Observed today: keyboard keys fail to respond.,Hardware,Hardware-02
+T0313,printer paper jams repeatedly.,Hardware,Hardware-03
+T0314,Please investigate: printer paper jams repeatedly.,Hardware,Hardware-03
+T0315,"Since this morning, printer paper jams repeatedly. Can you help?",Hardware,Hardware-03
+T0316,Employee reports printer paper jams repeatedly after restart.,Hardware,Hardware-03
+T0317,Support needed because printer paper jams repeatedly.,Hardware,Hardware-03
+T0318,"During routine work, printer paper jams repeatedly.",Hardware,Hardware-03
+T0319,Recurring issue: printer paper jams repeatedly.,Hardware,Hardware-03
+T0320,Observed today: printer paper jams repeatedly.,Hardware,Hardware-03
+T0321,mouse pointer stops moving.,Hardware,Hardware-04
+T0322,Please investigate: mouse pointer stops moving.,Hardware,Hardware-04
+T0323,"Since this morning, mouse pointer stops moving. Can you help?",Hardware,Hardware-04
+T0324,Employee reports mouse pointer stops moving after restart.,Hardware,Hardware-04
+T0325,Support needed because mouse pointer stops moving.,Hardware,Hardware-04
+T0326,"During routine work, mouse pointer stops moving.",Hardware,Hardware-04
+T0327,Recurring issue: mouse pointer stops moving.,Hardware,Hardware-04
+T0328,Observed today: mouse pointer stops moving.,Hardware,Hardware-04
+T0329,webcam device not detected.,Hardware,Hardware-05
+T0330,Please investigate: webcam device not detected.,Hardware,Hardware-05
+T0331,"Since this morning, webcam device not detected. Can you help?",Hardware,Hardware-05
+T0332,Employee reports webcam device not detected after restart.,Hardware,Hardware-05
+T0333,Support needed because webcam device not detected.,Hardware,Hardware-05
+T0334,"During routine work, webcam device not detected.",Hardware,Hardware-05
+T0335,Recurring issue: webcam device not detected.,Hardware,Hardware-05
+T0336,Observed today: webcam device not detected.,Hardware,Hardware-05
+T0337,laptop disk makes clicking noise.,Hardware,Hardware-06
+T0338,Please investigate: laptop disk makes clicking noise.,Hardware,Hardware-06
+T0339,"Since this morning, laptop disk makes clicking noise. Can you help?",Hardware,Hardware-06
+T0340,Employee reports laptop disk makes clicking noise after restart.,Hardware,Hardware-06
+T0341,Support needed because laptop disk makes clicking noise.,Hardware,Hardware-06
+T0342,"During routine work, laptop disk makes clicking noise.",Hardware,Hardware-06
+T0343,Recurring issue: laptop disk makes clicking noise.,Hardware,Hardware-06
+T0344,Observed today: laptop disk makes clicking noise.,Hardware,Hardware-06
+T0345,headset microphone produces static.,Hardware,Hardware-07
+T0346,Please investigate: headset microphone produces static.,Hardware,Hardware-07
+T0347,"Since this morning, headset microphone produces static. Can you help?",Hardware,Hardware-07
+T0348,Employee reports headset microphone produces static after restart.,Hardware,Hardware-07
+T0349,Support needed because headset microphone produces static.,Hardware,Hardware-07
+T0350,"During routine work, headset microphone produces static.",Hardware,Hardware-07
+T0351,Recurring issue: headset microphone produces static.,Hardware,Hardware-07
+T0352,Observed today: headset microphone produces static.,Hardware,Hardware-07
+T0353,laptop power adapter overheats.,Hardware,Hardware-08
+T0354,Please investigate: laptop power adapter overheats.,Hardware,Hardware-08
+T0355,"Since this morning, laptop power adapter overheats. Can you help?",Hardware,Hardware-08
+T0356,Employee reports laptop power adapter overheats after restart.,Hardware,Hardware-08
+T0357,Support needed because laptop power adapter overheats.,Hardware,Hardware-08
+T0358,"During routine work, laptop power adapter overheats.",Hardware,Hardware-08
+T0359,Recurring issue: laptop power adapter overheats.,Hardware,Hardware-08
+T0360,Observed today: laptop power adapter overheats.,Hardware,Hardware-08
+T0361,external monitor shows no display.,Hardware,Hardware-09
+T0362,Please investigate: external monitor shows no display.,Hardware,Hardware-09
+T0363,"Since this morning, external monitor shows no display. Can you help?",Hardware,Hardware-09
+T0364,Employee reports external monitor shows no display after restart.,Hardware,Hardware-09
+T0365,Support needed because external monitor shows no display.,Hardware,Hardware-09
+T0366,"During routine work, external monitor shows no display.",Hardware,Hardware-09
+T0367,Recurring issue: external monitor shows no display.,Hardware,Hardware-09
+T0368,Observed today: external monitor shows no display.,Hardware,Hardware-09
+T0369,printer toner cartridge not recognized.,Hardware,Hardware-10
+T0370,Please investigate: printer toner cartridge not recognized.,Hardware,Hardware-10
+T0371,"Since this morning, printer toner cartridge not recognized. Can you help?",Hardware,Hardware-10
+T0372,Employee reports printer toner cartridge not recognized after restart.,Hardware,Hardware-10
+T0373,Support needed because printer toner cartridge not recognized.,Hardware,Hardware-10
+T0374,"During routine work, printer toner cartridge not recognized.",Hardware,Hardware-10
+T0375,Recurring issue: printer toner cartridge not recognized.,Hardware,Hardware-10
+T0376,Observed today: printer toner cartridge not recognized.,Hardware,Hardware-10
+T0377,keyboard USB connector physically damaged.,Hardware,Hardware-11
+T0378,Please investigate: keyboard USB connector physically damaged.,Hardware,Hardware-11
+T0379,"Since this morning, keyboard USB connector physically damaged. Can you help?",Hardware,Hardware-11
+T0380,Employee reports keyboard USB connector physically damaged after restart.,Hardware,Hardware-11
+T0381,Support needed because keyboard USB connector physically damaged.,Hardware,Hardware-11
+T0382,"During routine work, keyboard USB connector physically damaged.",Hardware,Hardware-11
+T0383,Recurring issue: keyboard USB connector physically damaged.,Hardware,Hardware-11
+T0384,Observed today: keyboard USB connector physically damaged.,Hardware,Hardware-11
+T0385,audit application freezes on startup.,Application,Application-00
+T0386,Please investigate: audit application freezes on startup.,Application,Application-00
+T0387,"Since this morning, audit application freezes on startup. Can you help?",Application,Application-00
+T0388,Employee reports audit application freezes on startup after restart.,Application,Application-00
+T0389,Support needed because audit application freezes on startup.,Application,Application-00
+T0390,"During routine work, audit application freezes on startup.",Application,Application-00
+T0391,Recurring issue: audit application freezes on startup.,Application,Application-00
+T0392,Observed today: audit application freezes on startup.,Application,Application-00
+T0393,software update fails during installation.,Application,Application-01
+T0394,Please investigate: software update fails during installation.,Application,Application-01
+T0395,"Since this morning, software update fails during installation. Can you help?",Application,Application-01
+T0396,Employee reports software update fails during installation after restart.,Application,Application-01
+T0397,Support needed because software update fails during installation.,Application,Application-01
+T0398,"During routine work, software update fails during installation.",Application,Application-01
+T0399,Recurring issue: software update fails during installation.,Application,Application-01
+T0400,Observed today: software update fails during installation.,Application,Application-01
+T0401,application crashes when opening file.,Application,Application-02
+T0402,Please investigate: application crashes when opening file.,Application,Application-02
+T0403,"Since this morning, application crashes when opening file. Can you help?",Application,Application-02
+T0404,Employee reports application crashes when opening file after restart.,Application,Application-02
+T0405,Support needed because application crashes when opening file.,Application,Application-02
+T0406,"During routine work, application crashes when opening file.",Application,Application-02
+T0407,Recurring issue: application crashes when opening file.,Application,Application-02
+T0408,Observed today: application crashes when opening file.,Application,Application-02
+T0409,report export fails in dashboard.,Application,Application-03
+T0410,Please investigate: report export fails in dashboard.,Application,Application-03
+T0411,"Since this morning, report export fails in dashboard. Can you help?",Application,Application-03
+T0412,Employee reports report export fails in dashboard after restart.,Application,Application-03
+T0413,Support needed because report export fails in dashboard.,Application,Application-03
+T0414,"During routine work, report export fails in dashboard.",Application,Application-03
+T0415,Recurring issue: report export fails in dashboard.,Application,Application-03
+T0416,Observed today: report export fails in dashboard.,Application,Application-03
+T0417,dashboard page renders blank.,Application,Application-04
+T0418,Please investigate: dashboard page renders blank.,Application,Application-04
+T0419,"Since this morning, dashboard page renders blank. Can you help?",Application,Application-04
+T0420,Employee reports dashboard page renders blank after restart.,Application,Application-04
+T0421,Support needed because dashboard page renders blank.,Application,Application-04
+T0422,"During routine work, dashboard page renders blank.",Application,Application-04
+T0423,Recurring issue: dashboard page renders blank.,Application,Application-04
+T0424,Observed today: dashboard page renders blank.,Application,Application-04
+T0425,form submission error in application.,Application,Application-05
+T0426,Please investigate: form submission error in application.,Application,Application-05
+T0427,"Since this morning, form submission error in application. Can you help?",Application,Application-05
+T0428,Employee reports form submission error in application after restart.,Application,Application-05
+T0429,Support needed because form submission error in application.,Application,Application-05
+T0430,"During routine work, form submission error in application.",Application,Application-05
+T0431,Recurring issue: form submission error in application.,Application,Application-05
+T0432,Observed today: form submission error in application.,Application,Application-05
+T0433,software installation wizard exits.,Application,Application-06
+T0434,Please investigate: software installation wizard exits.,Application,Application-06
+T0435,"Since this morning, software installation wizard exits. Can you help?",Application,Application-06
+T0436,Employee reports software installation wizard exits after restart.,Application,Application-06
+T0437,Support needed because software installation wizard exits.,Application,Application-06
+T0438,"During routine work, software installation wizard exits.",Application,Application-06
+T0439,Recurring issue: software installation wizard exits.,Application,Application-06
+T0440,Observed today: software installation wizard exits.,Application,Application-06
+T0441,application license expired.,Application,Application-07
+T0442,Please investigate: application license expired.,Application,Application-07
+T0443,"Since this morning, application license expired. Can you help?",Application,Application-07
+T0444,Employee reports application license expired after restart.,Application,Application-07
+T0445,Support needed because application license expired.,Application,Application-07
+T0446,"During routine work, application license expired.",Application,Application-07
+T0447,Recurring issue: application license expired.,Application,Application-07
+T0448,Observed today: application license expired.,Application,Application-07
+T0449,report filter produces incorrect totals.,Application,Application-08
+T0450,Please investigate: report filter produces incorrect totals.,Application,Application-08
+T0451,"Since this morning, report filter produces incorrect totals. Can you help?",Application,Application-08
+T0452,Employee reports report filter produces incorrect totals after restart.,Application,Application-08
+T0453,Support needed because report filter produces incorrect totals.,Application,Application-08
+T0454,"During routine work, report filter produces incorrect totals.",Application,Application-08
+T0455,Recurring issue: report filter produces incorrect totals.,Application,Application-08
+T0456,Observed today: report filter produces incorrect totals.,Application,Application-08
+T0457,application menu button does not respond.,Application,Application-09
+T0458,Please investigate: application menu button does not respond.,Application,Application-09
+T0459,"Since this morning, application menu button does not respond. Can you help?",Application,Application-09
+T0460,Employee reports application menu button does not respond after restart.,Application,Application-09
+T0461,Support needed because application menu button does not respond.,Application,Application-09
+T0462,"During routine work, application menu button does not respond.",Application,Application-09
+T0463,Recurring issue: application menu button does not respond.,Application,Application-09
+T0464,Observed today: application menu button does not respond.,Application,Application-09
+T0465,software configuration fails to save.,Application,Application-10
+T0466,Please investigate: software configuration fails to save.,Application,Application-10
+T0467,"Since this morning, software configuration fails to save. Can you help?",Application,Application-10
+T0468,Employee reports software configuration fails to save after restart.,Application,Application-10
+T0469,Support needed because software configuration fails to save.,Application,Application-10
+T0470,"During routine work, software configuration fails to save.",Application,Application-10
+T0471,Recurring issue: software configuration fails to save.,Application,Application-10
+T0472,Observed today: software configuration fails to save.,Application,Application-10
+T0473,dashboard report download returns error.,Application,Application-11
+T0474,Please investigate: dashboard report download returns error.,Application,Application-11
+T0475,"Since this morning, dashboard report download returns error. Can you help?",Application,Application-11
+T0476,Employee reports dashboard report download returns error after restart.,Application,Application-11
+T0477,Support needed because dashboard report download returns error.,Application,Application-11
+T0478,"During routine work, dashboard report download returns error.",Application,Application-11
+T0479,Recurring issue: dashboard report download returns error.,Application,Application-11
+T0480,Observed today: dashboard report download returns error.,Application,Application-11
+T0481,production database unavailable.,Infrastructure,Infrastructure-00
+T0482,Please investigate: production database unavailable.,Infrastructure,Infrastructure-00
+T0483,"Since this morning, production database unavailable. Can you help?",Infrastructure,Infrastructure-00
+T0484,Employee reports production database unavailable after restart.,Infrastructure,Infrastructure-00
+T0485,Support needed because production database unavailable.,Infrastructure,Infrastructure-00
+T0486,"During routine work, production database unavailable.",Infrastructure,Infrastructure-00
+T0487,Recurring issue: production database unavailable.,Infrastructure,Infrastructure-00
+T0488,Observed today: production database unavailable.,Infrastructure,Infrastructure-00
+T0489,server disk capacity exhausted.,Infrastructure,Infrastructure-01
+T0490,Please investigate: server disk capacity exhausted.,Infrastructure,Infrastructure-01
+T0491,"Since this morning, server disk capacity exhausted. Can you help?",Infrastructure,Infrastructure-01
+T0492,Employee reports server disk capacity exhausted after restart.,Infrastructure,Infrastructure-01
+T0493,Support needed because server disk capacity exhausted.,Infrastructure,Infrastructure-01
+T0494,"During routine work, server disk capacity exhausted.",Infrastructure,Infrastructure-01
+T0495,Recurring issue: server disk capacity exhausted.,Infrastructure,Infrastructure-01
+T0496,Observed today: server disk capacity exhausted.,Infrastructure,Infrastructure-01
+T0497,backup job fails overnight.,Infrastructure,Infrastructure-02
+T0498,Please investigate: backup job fails overnight.,Infrastructure,Infrastructure-02
+T0499,"Since this morning, backup job fails overnight. Can you help?",Infrastructure,Infrastructure-02
+T0500,Employee reports backup job fails overnight after restart.,Infrastructure,Infrastructure-02
+T0501,Support needed because backup job fails overnight.,Infrastructure,Infrastructure-02
+T0502,"During routine work, backup job fails overnight.",Infrastructure,Infrastructure-02
+T0503,Recurring issue: backup job fails overnight.,Infrastructure,Infrastructure-02
+T0504,Observed today: backup job fails overnight.,Infrastructure,Infrastructure-02
+T0505,database query timeout on server.,Infrastructure,Infrastructure-03
+T0506,Please investigate: database query timeout on server.,Infrastructure,Infrastructure-03
+T0507,"Since this morning, database query timeout on server. Can you help?",Infrastructure,Infrastructure-03
+T0508,Employee reports database query timeout on server after restart.,Infrastructure,Infrastructure-03
+T0509,Support needed because database query timeout on server.,Infrastructure,Infrastructure-03
+T0510,"During routine work, database query timeout on server.",Infrastructure,Infrastructure-03
+T0511,Recurring issue: database query timeout on server.,Infrastructure,Infrastructure-03
+T0512,Observed today: database query timeout on server.,Infrastructure,Infrastructure-03
+T0513,virtual machine host unreachable.,Infrastructure,Infrastructure-04
+T0514,Please investigate: virtual machine host unreachable.,Infrastructure,Infrastructure-04
+T0515,"Since this morning, virtual machine host unreachable. Can you help?",Infrastructure,Infrastructure-04
+T0516,Employee reports virtual machine host unreachable after restart.,Infrastructure,Infrastructure-04
+T0517,Support needed because virtual machine host unreachable.,Infrastructure,Infrastructure-04
+T0518,"During routine work, virtual machine host unreachable.",Infrastructure,Infrastructure-04
+T0519,Recurring issue: virtual machine host unreachable.,Infrastructure,Infrastructure-04
+T0520,Observed today: virtual machine host unreachable.,Infrastructure,Infrastructure-04
+T0521,storage volume offline in data center.,Infrastructure,Infrastructure-05
+T0522,Please investigate: storage volume offline in data center.,Infrastructure,Infrastructure-05
+T0523,"Since this morning, storage volume offline in data center. Can you help?",Infrastructure,Infrastructure-05
+T0524,Employee reports storage volume offline in data center after restart.,Infrastructure,Infrastructure-05
+T0525,Support needed because storage volume offline in data center.,Infrastructure,Infrastructure-05
+T0526,"During routine work, storage volume offline in data center.",Infrastructure,Infrastructure-05
+T0527,Recurring issue: storage volume offline in data center.,Infrastructure,Infrastructure-05
+T0528,Observed today: storage volume offline in data center.,Infrastructure,Infrastructure-05
+T0529,server CPU overloaded.,Infrastructure,Infrastructure-06
+T0530,Please investigate: server CPU overloaded.,Infrastructure,Infrastructure-06
+T0531,"Since this morning, server CPU overloaded. Can you help?",Infrastructure,Infrastructure-06
+T0532,Employee reports server CPU overloaded after restart.,Infrastructure,Infrastructure-06
+T0533,Support needed because server CPU overloaded.,Infrastructure,Infrastructure-06
+T0534,"During routine work, server CPU overloaded.",Infrastructure,Infrastructure-06
+T0535,Recurring issue: server CPU overloaded.,Infrastructure,Infrastructure-06
+T0536,Observed today: server CPU overloaded.,Infrastructure,Infrastructure-06
+T0537,database replication lag increasing.,Infrastructure,Infrastructure-07
+T0538,Please investigate: database replication lag increasing.,Infrastructure,Infrastructure-07
+T0539,"Since this morning, database replication lag increasing. Can you help?",Infrastructure,Infrastructure-07
+T0540,Employee reports database replication lag increasing after restart.,Infrastructure,Infrastructure-07
+T0541,Support needed because database replication lag increasing.,Infrastructure,Infrastructure-07
+T0542,"During routine work, database replication lag increasing.",Infrastructure,Infrastructure-07
+T0543,Recurring issue: database replication lag increasing.,Infrastructure,Infrastructure-07
+T0544,Observed today: database replication lag increasing.,Infrastructure,Infrastructure-07
+T0545,server memory exhausted under load.,Infrastructure,Infrastructure-08
+T0546,Please investigate: server memory exhausted under load.,Infrastructure,Infrastructure-08
+T0547,"Since this morning, server memory exhausted under load. Can you help?",Infrastructure,Infrastructure-08
+T0548,Employee reports server memory exhausted under load after restart.,Infrastructure,Infrastructure-08
+T0549,Support needed because server memory exhausted under load.,Infrastructure,Infrastructure-08
+T0550,"During routine work, server memory exhausted under load.",Infrastructure,Infrastructure-08
+T0551,Recurring issue: server memory exhausted under load.,Infrastructure,Infrastructure-08
+T0552,Observed today: server memory exhausted under load.,Infrastructure,Infrastructure-08
+T0553,backup restore fails on storage cluster.,Infrastructure,Infrastructure-09
+T0554,Please investigate: backup restore fails on storage cluster.,Infrastructure,Infrastructure-09
+T0555,"Since this morning, backup restore fails on storage cluster. Can you help?",Infrastructure,Infrastructure-09
+T0556,Employee reports backup restore fails on storage cluster after restart.,Infrastructure,Infrastructure-09
+T0557,Support needed because backup restore fails on storage cluster.,Infrastructure,Infrastructure-09
+T0558,"During routine work, backup restore fails on storage cluster.",Infrastructure,Infrastructure-09
+T0559,Recurring issue: backup restore fails on storage cluster.,Infrastructure,Infrastructure-09
+T0560,Observed today: backup restore fails on storage cluster.,Infrastructure,Infrastructure-09
+T0561,database connection pool exhausted.,Infrastructure,Infrastructure-10
+T0562,Please investigate: database connection pool exhausted.,Infrastructure,Infrastructure-10
+T0563,"Since this morning, database connection pool exhausted. Can you help?",Infrastructure,Infrastructure-10
+T0564,Employee reports database connection pool exhausted after restart.,Infrastructure,Infrastructure-10
+T0565,Support needed because database connection pool exhausted.,Infrastructure,Infrastructure-10
+T0566,"During routine work, database connection pool exhausted.",Infrastructure,Infrastructure-10
+T0567,Recurring issue: database connection pool exhausted.,Infrastructure,Infrastructure-10
+T0568,Observed today: database connection pool exhausted.,Infrastructure,Infrastructure-10
+T0569,virtual machine fails to boot on host.,Infrastructure,Infrastructure-11
+T0570,Please investigate: virtual machine fails to boot on host.,Infrastructure,Infrastructure-11
+T0571,"Since this morning, virtual machine fails to boot on host. Can you help?",Infrastructure,Infrastructure-11
+T0572,Employee reports virtual machine fails to boot on host after restart.,Infrastructure,Infrastructure-11
+T0573,Support needed because virtual machine fails to boot on host.,Infrastructure,Infrastructure-11
+T0574,"During routine work, virtual machine fails to boot on host.",Infrastructure,Infrastructure-11
+T0575,Recurring issue: virtual machine fails to boot on host.,Infrastructure,Infrastructure-11
+T0576,Observed today: virtual machine fails to boot on host.,Infrastructure,Infrastructure-11
